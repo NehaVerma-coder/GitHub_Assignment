@@ -1,1 +1,4 @@
-This is day2 of SIP AI solution: development to production 
+Full Name: Neha Verma
+Enrollment Number: BTIT25O1089
+
+Today I learned the basics of NumPy, Pandas, Git and GitHub.
